@@ -9,6 +9,10 @@ adjust-cell-height = 14
 cursor-style = block
 shell-integration-features = no-cursor
 
+# Fix for Monaspace fonts
+font-codepoint-map = U+1F300-U+1FAFF=Apple Color Emoji
+font-codepoint-map = U+2600-U+27BF=Apple Color Emoji
+
 # Optional, machine-local overrides written by ghst. Must stay last so they win
 # over the values set above.
 config-file = ?theme-override
